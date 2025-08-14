@@ -1,0 +1,7 @@
+git init
+echo "client/node_modules/" >> .gitignore
+echo "client/dist/" >> .gitignore
+echo "server/target/" >> .gitignore
+echo ".vscode/" >> .gitignore
+git add .
+git commit -m "Initial React + Spring Boot setup"
