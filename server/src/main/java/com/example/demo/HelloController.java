@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController                   // <-- add this
-@RequestMapping("/api")
+@RequestMapping("/abdi")
 public class HelloController {
 
   @GetMapping("/hello")
